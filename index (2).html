@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AG TEAM | ایده‌های بزرگ، آینده‌های بزرگ</title>
+<style>
+:root{--bg:#081426;--panel:#11243d;--blue:#48b5ff;--red:#ff647c;--text:#f4f8ff;--muted:#b7c8dc}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(circle at top,#183b60,#081426 62%);font-family:Tahoma,Arial,sans-serif;color:var(--text)}
+.top{max-width:1050px;margin:auto;padding:20px}
+nav{display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap;padding:12px 0}
+.brand{font-size:25px;font-weight:900;letter-spacing:1px;color:#fff}.brand b{color:var(--blue)}
+nav a{color:var(--muted);text-decoration:none;margin:0 8px;font-size:14px}
+nav a:hover{color:white}
+.hero{text-align:center;padding:65px 15px 55px}
+.logo{display:inline-grid;place-items:center;width:92px;height:92px;border-radius:26px;background:linear-gradient(135deg,var(--blue),#315dd5);font-size:37px;font-weight:900;box-shadow:0 12px 35px #0006}
+h1{font-size:clamp(34px,7vw,56px);margin:18px 0 8px}.hero p{color:var(--muted);font-size:18px}
+.tag{color:#8ed8ff;font-weight:bold;letter-spacing:1px}
+.btn{display:inline-block;margin-top:18px;padding:13px 22px;border-radius:13px;background:linear-gradient(135deg,#2498e8,#315dd5);color:white;text-decoration:none;font-weight:bold}
+section{max-width:1050px;margin:0 auto;padding:30px 20px}
+.section-title{text-align:center;font-size:28px;margin:0 0 8px}.section-sub{text-align:center;color:var(--muted);margin:0 0 25px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:15px}
+.tile{display:block;text-decoration:none;color:white;background:#10233bde;border:1px solid #ffffff20;border-radius:20px;padding:22px;min-height:145px;transition:.2s}
+.tile:hover{transform:translateY(-4px);border-color:#48b5ff88}
+.tile .icon{font-size:30px}.tile h3{margin:10px 0 7px}.tile p{color:var(--muted);line-height:1.8;margin:0;font-size:14px}
+.about{background:#10233bde;border:1px solid #ffffff20;border-radius:20px;padding:25px;text-align:center;line-height:2;color:var(--muted)}
+footer{text-align:center;color:#91a9c4;font-size:13px;padding:30px 15px}
+#math{scroll-margin-top:15px}
+#math .math-card{background:#10233bde;border:1px solid #ffffff20;border-radius:22px;padding:22px;box-shadow:0 14px 35px #0003}
+#math label{display:block;color:var(--muted);margin-bottom:10px}
+#math input{width:100%;padding:17px;border-radius:14px;border:2px solid #315477;background:#07182b;color:white;font-size:24px;text-align:center;outline:none}
+#math input:focus{border-color:var(--blue)}
+#math .buttons{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:12px}
+#math button{border:0;border-radius:13px;padding:13px 8px;font-size:18px;font-weight:bold;cursor:pointer;background:#172e4d;color:white}
+#math button:hover{filter:brightness(1.2)}
+#math button.primary{background:linear-gradient(135deg,#2498e8,#315dd5);grid-column:span 4;padding:15px}
+#math .hint{font-size:13px;color:var(--muted);line-height:1.8;margin:12px 2px 0}
+#math .result{font-size:clamp(25px,6vw,40px);font-weight:bold;text-align:center;color:#75d5ff;overflow-wrap:anywhere;direction:ltr}
+#math .steps{line-height:2;font-size:17px;white-space:pre-line}
+#math .drawing{min-height:100px;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:9px;padding:16px;background:#07182b;border-radius:16px}
+#math .group{display:flex;flex-wrap:wrap;gap:5px;justify-content:center;max-width:48%}
+#math .sign{font-size:28px;color:var(--blue);font-weight:bold}
+#math .barwrap{width:min(100%,480px);text-align:center;line-height:2}
+#math .bar{height:23px;background:linear-gradient(90deg,#43b8ff,#8b82ff);border-radius:20px;margin:10px 0}
+#math .note{color:var(--muted);font-size:13px;text-align:center;margin-top:10px}
+@media(max-width:480px){.top{padding:12px}nav a{margin:0 4px}#math .math-card{padding:16px}#math .buttons{gap:7px}#math button{font-size:16px}}
+</style>
+</head>
+<body>
+<div class="top">
+<nav>
+ <div class="brand"><b>AG</b> TEAM</div>
+ <div><a href="#home">خانه</a><a href="#services">بخش‌ها</a><a href="#math">AG Math</a><a href="#about">درباره ما</a></div>
+</nav>
+</div>
+<header class="hero" id="home">
+ <div class="logo">AG</div>
+ <h1>AG TEAM</h1>
+ <p class="tag">Dream Big • Create More • AG Forever</p>
+ <p>ایده‌های بزرگ، آینده‌های بزرگ!</p>
+ <a class="btn" href="#services">شروع کن</a>
+</header>
+
+<section id="services">
+ <h2 class="section-title">دنیای AG TEAM</h2>
+ <p class="section-sub">یادگیری، خلاقیت و ساختن آینده</p>
+ <div class="cards">
+  <a class="tile" href="#math"><div class="icon">🧮</div><h3>AG Math</h3><p>حل مسئله‌های ریاضی با توضیح و شکل‌های فوتبالی.</p></a>
+  <div class="tile"><div class="icon">🤖</div><h3>رباتیک</h3><p>ایده‌پردازی و آشنایی با دنیای ربات‌ها.</p></div>
+  <div class="tile"><div class="icon">🧠</div><h3>هوش مصنوعی</h3><p>کشف فناوری‌های هوشمند و کاربردهای آن‌ها.</p></div>
+  <div class="tile"><div class="icon">⚽</div><h3>فوتبال</h3><p>هیجان فوتبال، تیم‌ها و تاکتیک‌ها.</p></div>
+  <div class="tile"><div class="icon">🎻</div><h3>موسیقی</h3><p>دنیای نت‌ها و سازها.</p></div>
+  <div class="tile"><div class="icon">💡</div><h3>ایده‌های تازه</h3><p>هر ایده می‌تواند شروع یک پروژهٔ بزرگ باشد.</p></div>
+ </div>
+</section>
+
+<section id="math">
+ <h2 class="section-title">🧮 AG Math</h2>
+ <p class="section-sub">فقط ریاضی؛ با توضیح ساده و شکل توپ فوتبال ⚽</p>
+ <div class="math-card">
+  <label for="problem">مسئلهٔ ریاضی را وارد کن</label>
+  <input id="problem" inputmode="decimal" autocomplete="off" placeholder="مثلاً ۲ + ۳" />
+  <div class="buttons">
+   <button type="button" data-op="+">＋ جمع</button>
+   <button type="button" data-op="-">− تفریق</button>
+   <button type="button" data-op="*">× ضرب</button>
+   <button type="button" data-op="/">÷ تقسیم</button>
+   <button type="button" class="primary" id="solve">حل کن و شکلش را بکش</button>
+  </div>
+  <p class="hint">نمونه: ۲+۲ یا ۴۵۰۰۰۰۰۰+۸۰۰۰۰۰۰۰۰ — فقط دو عدد و یک عمل ریاضی وارد کن.</p>
+ </div>
+ <div class="math-card" id="answerCard" hidden style="margin-top:16px">
+  <div class="result" id="result"></div>
+  <div class="steps" id="steps"></div>
+  <h3 style="text-align:center;margin-bottom:10px">شکل مسئله 🎨</h3>
+  <div class="drawing" id="drawing"></div>
+  <div class="note" id="drawingNote"></div>
+ </div>
+</section>
+
+<section id="about">
+ <h2 class="section-title">درباره AG TEAM</h2>
+ <div class="about">AG TEAM یعنی خلاقیت، یادگیری و ساختن چیزهای تازه.<br><strong style="color:#8ed8ff">AG؛ ایده‌های بزرگ، آینده‌های بزرگ!</strong></div>
+</section>
+<footer>AG TEAM • Dream Big • Create More • AG Forever</footer>
+
+<script>
+const $=id=>document.getElementById(id);
+const faDigits='۰۱۲۳۴۵۶۷۸۹';
+function normalize(s){return s.replace(/[۰-۹]/g,d=>String(faDigits.indexOf(d))).replace(/٬/g,'').replace(/٫/g,'.').replace(/,/g,'').replace(/×/g,'*').replace(/÷/g,'/').replace(/\s/g,'');}
+function fmt(n){if(!Number.isFinite(n))return 'تعریف‌نشده';return Number.isInteger(n)?n.toLocaleString('en-US'):Number(n.toFixed(8)).toString();}
+function draw(a,b,op,r){
+ const box=$('drawing');box.innerHTML='';$('drawingNote').textContent='';
+ const absA=Math.abs(a),absB=Math.abs(b),absR=Math.abs(r);
+ if((op==='+'||op==='-')&&Number.isInteger(a)&&Number.isInteger(b)&&a>=0&&b>=0&&absA+absB<=30){
+  const g1=document.createElement('div');g1.className='group';
+  for(let i=0;i<absA;i++){let d=document.createElement('span');d.textContent='⚽️';d.style.fontSize='27px';g1.append(d)}
+  const sign=document.createElement('span');sign.className='sign';sign.textContent=op==='+'?'+':'−';
+  const g2=document.createElement('div');g2.className='group';
+  for(let i=0;i<absB;i++){let d=document.createElement('span');d.textContent='⚽️';d.style.fontSize='27px';g2.append(d)}
+  const equal=document.createElement('span');equal.className='sign';equal.textContent='=';
+  const total=document.createElement('div');total.className='group';
+  for(let i=0;i<Math.min(absR,30);i++){let d=document.createElement('span');d.textContent='⚽️';d.style.fontSize='27px';total.append(d)}
+  box.append(g1,sign,g2,equal,total);
+  $('drawingNote').textContent='هر توپ یک واحد است؛ توپ‌های دو گروه را با هم می‌شماریم.';
+ }else{
+  const w=document.createElement('div');w.className='barwrap';
+  let expl=op==='+'?'به اندازهٔ عدد دوم اضافه می‌کنیم.':op==='-'?'به اندازهٔ عدد دوم کم می‌کنیم.':op==='*'?'گروه‌های مساوی را با هم حساب می‌کنیم.':'عدد را به قسمت‌های مساوی تقسیم می‌کنیم.';
+  w.innerHTML=`<div>${fmt(a)} ${op} ${fmt(b)}</div><div class="bar" style="width:100%"></div><div>${expl}</div><strong>نتیجه: ${fmt(r)} ⚽️</strong>`;
+  box.append(w);$('drawingNote').textContent='برای عددهای بزرگ، شکل نواری همراه با توپ نمایش داده می‌شود تا صفحه شلوغ نشود.';
+ }
+}
+function solve(){
+ const s=normalize($('problem').value);
+ const m=s.match(/^([+-]?\d+(?:\.\d+)?)([+\-*/])([+-]?\d+(?:\.\d+)?)$/);
+ if(!m){$('answerCard').hidden=false;$('result').textContent='ورودی درست نیست';$('steps').textContent='لطفاً یک عبارت مثل ۲+۲ یا ۱۲÷۳ وارد کن.';$('drawing').innerHTML='';$('drawingNote').textContent='';return;}
+ const a=Number(m[1]),op=m[2],b=Number(m[3]);let r;
+ if(op==='+')r=a+b;else if(op==='-')r=a-b;else if(op==='*')r=a*b;else r=b===0?NaN:a/b;
+ $('answerCard').hidden=false;$('result').textContent=fmt(r);
+ let explanation=op==='+'?`توضیح: ${fmt(a)} را با ${fmt(b)} جمع می‌کنیم.`:op==='-'?`توضیح: ${fmt(b)} را از ${fmt(a)} کم می‌کنیم.`:op==='*'?`توضیح: ${fmt(a)} گروهِ ${fmt(b)}تایی را حساب می‌کنیم.`:b===0?'تقسیم بر صفر تعریف نشده است.':`توضیح: ${fmt(a)} را به ${fmt(b)} قسمت مساوی تقسیم می‌کنیم.`;
+ $('steps').textContent=`${fmt(a)} ${op==='*'?'×':op==='/'?'÷':op} ${fmt(b)} = ${fmt(r)}\n${explanation}`;draw(a,b,op,r);
+}
+$('solve').addEventListener('click',solve);
+$('problem').addEventListener('keydown',e=>{if(e.key==='Enter')solve()});
+document.querySelectorAll('#math [data-op]').forEach(btn=>btn.addEventListener('click',()=>{$('problem').value+=btn.dataset.op;$('problem').focus()}));
+</script>
+</body>
+</html>
